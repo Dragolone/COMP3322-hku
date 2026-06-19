@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HKIA Realtime Flight Information</title>
+  <link rel="stylesheet" href="flight.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <h1>Hong Kong International Airport<br>Realtime Flight Information</h1>
+    </header>
+
+    <section class="toolbar">
+      <p class="date-line">Date: <span id="current-date"></span></p>
+
+      <div class="controls-row">
+        <div class="toggle-wrap" aria-label="Flight context switch">
+          <span id="departure-label" class="toggle-label active">Departure</span>
+          <button id="view-toggle" class="toggle" type="button" aria-label="Toggle arrival or departure view" aria-pressed="false">
+            <span class="toggle-knob"></span>
+          </button>
+          <span id="arrival-label" class="toggle-label">Arrival</span>
+        </div>
+
+        <button id="reload-btn" class="action-btn reload-btn" type="button">Reload</button>
+      </div>
+
+      <div class="search-row">
+        <input id="search-input" type="text" placeholder="Search location or airport name" aria-label="Search location or airport name">
+        <button id="reset-btn" class="action-btn reset-btn" type="button">Reset</button>
+      </div>
+    </section>
+
+    <section class="results">
+      <div class="section-header">
+        <h2 id="section-title">Departure Information</h2>
+        <p id="section-subtitle" class="section-subtitle">(Next TWENTY flights)</p>
+      </div>
+
+      <div id="status-message" class="status-message" hidden></div>
+      <div id="flight-grid" class="flight-grid"></div>
+    </section>
+  </main>
+
+  <script src="flight.js"></script>
+</body>
+</html>

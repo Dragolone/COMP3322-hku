@@ -1,0 +1,15 @@
+GenAI Usage Report
+
+Model used:
+ChatGPT
+
+Purpose:
+I used GenAI to understand how to structure an Express.js REST API with Mongoose, how to create route handlers for the assignment specification, and how to format JSON responses and error responses.
+
+Prompts/questions used:
+1. Help me implement a COMP3322 Express.js and MongoDB assignment from the provided specification.
+2. Write route handlers for /cities/v1/all, /cities/v1/alpha, /cities/v1/timezone, and /cities/v1/{city} based on the required output formats.
+3. Explain how to import and export the MongoDB collection using mongoimport and mongoexport.
+
+Adopted code snippets:
+The final index.js was adapted from GenAI suggestions and then adjusted to match the assignment requirements, including field names, sorting order, Coordinates formatting, 404 messages, and unknown-route handling.

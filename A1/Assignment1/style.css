@@ -1,0 +1,435 @@
+body {
+    margin: 0;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    background: #f2f2f2;
+    color: #111;
+    line-height: 1.35;
+}
+
+.container {
+    width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+}
+
+.page-header {
+    text-align: center;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.page-header h2 {
+    margin: 10px 0 50px 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.header-info {
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+.program-title {
+    margin: 24px 0 10px 0;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.section {
+    margin-top: 18px;
+}
+
+.section h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+ol {
+    margin: 0;
+    padding-left: 0;
+}
+
+ol > li {
+    list-style-position: inside;
+    padding-left: 1.6em;
+    text-indent: -1.6em;
+    margin: 4px 0;
+}
+
+ol > li > p {
+    margin: 0;
+}
+
+ul {
+    margin: 6px 0;
+    padding-left: 26px;
+    list-style-type: disc;
+}
+
+ul ul {
+    margin-top: 6px;
+    padding-left: 26px;
+    list-style-type: square;
+}
+
+p {
+    margin: 8px 0;
+}
+
+.indent {
+    margin-left: 26px;
+}
+
+.code-block {
+    font-family: Consolas, "Courier New", monospace;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px;
+    white-space: pre;
+    overflow-x: auto;
+    margin: 8px 0;
+}
+
+.mono {
+    font-family: Consolas, "Courier New", monospace;
+}
+
+.table-wrap {
+    margin-top: 10px;
+}
+
+.grading-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.grading-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    vertical-align: top;
+}
+
+.col1 {
+    width: 22%;
+    font-weight: 600;
+}
+
+.col2 {
+    width: 24%;
+    font-weight: 600;
+}
+
+.col3 {
+    width: 54%;
+}
+
+.muted {
+    font-weight: 600;
+    color: #444;
+    font-size: 0.95em;
+}
+
+mark {
+    background: #ffeb70;
+    padding: 0 3px;
+}
+
+mark.cmd {
+    font-style: italic;
+    font-weight: 600;
+}
+
+mark.hl-blue {
+    background: #aee7ff;
+    padding: 0 4px;
+    border-radius: 2px;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.code-block mark.hl-blue {
+    font-family: inherit;
+}
+
+.bottom-spacer {
+    height: 60px;
+}
+
+.mobile-nav {
+    display: none;
+}
+
+@media (max-width: 499px) {
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .header-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .deadline {
+        order: -1;
+    }
+
+    .program-title {
+        text-align: left;
+        font-size: 18px;
+    }
+
+    .indent {
+        margin-left: 0;
+    }
+
+    .code-block {
+        overflow-x: auto;
+    }
+
+    .grading-table,
+    .grading-table tbody,
+    .grading-table tr,
+    .grading-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .grading-table tr {
+        border: 1px solid #ccc;
+        margin: 10px 0;
+    }
+
+    .grading-table td {
+        border: none;
+        border-top: 1px solid #ccc;
+    }
+
+    .grading-table td:first-child {
+        border-top: none;
+    }
+
+    .col1,
+    .col2,
+    .col3 {
+        width: 100%;
+    }
+
+    .mobile-nav {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #000;
+        justify-content: space-around;
+        gap: 6px;
+        padding: 6px 4px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .mobile-nav a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 12px;
+        padding: 10px 8px;
+        flex: 0 0 auto;
+    }
+
+    .bottom-spacer {
+        height: 75px;
+    }
+}
+
+.code-box {
+    background: #efefef;
+    border: 1px solid #d2d2d2;
+    padding: 12px 14px;
+    margin: 10px 0 14px 0;
+    overflow-x: auto;
+}
+
+.code-box pre {
+    margin: 0;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.35;
+    white-space: pre;
+}
+
+.spec-dl {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    column-gap: 18px;
+    row-gap: 8px;
+    margin: 10px 0 18px 0;
+}
+
+.spec-dl dt {
+    grid-column: 1;
+    margin: 0;
+    font-weight: 600;
+}
+
+.spec-dl dd {
+    grid-column: 2;
+    margin: 0;
+}
+
+#specification ul {
+    margin: 6px 0 10px 0;
+    padding-left: 0;
+    list-style-position: inside;
+    list-style-type: disc;
+}
+
+#specification ul > li {
+    padding-left: 1.4em;
+    text-indent: -1.4em;
+    margin: 6px 0;
+}
+
+#specification ul ul {
+    margin: 6px 0 10px 0;
+    padding-left: 22px;
+    list-style-position: outside;
+    list-style-type: square;
+}
+
+#specification ul ul > li {
+    padding-left: 0;
+    text-indent: 0;
+}
+
+#specification pre::first-line {
+    font-weight: 600;
+}
+
+#specification .code-block,
+#specification .code-box {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+#specification .code-block,
+#specification .code-box,
+#specification pre {
+    font-family: Consolas, "Courier New", monospace !important;
+    white-space: pre !important;
+    overflow-x: auto;
+    font-weight: 600;
+}
+
+#specification li .code-block,
+#specification li .code-box {
+    margin: 6px 0 12px 1.4em !important;
+}
+
+#specification .code-block pre,
+#specification .code-box pre {
+    margin: 0 !important;
+}
+
+#specification li > pre {
+    margin: 6px 0 12px 1.4em !important;
+}
+
+#specification mark.hl-blue {
+    font-weight: 600;
+}
+
+.spec-dl dt {
+    font-weight: 600;
+}
+
+#specification .spec-dl,
+#specification .spec-dl * {
+    font-weight: normal;
+}
+
+#specification mark.hl-blue {
+    font-family: Consolas, "Courier New", monospace !important;
+}
+
+mark.cmd {
+    background: none !important;
+    font-style: normal !important;
+    font-weight: normal !important;
+}
+
+.cmd-strong {
+    font-style: italic;
+    font-weight: 600;
+}
+
+#specification mark.hl-blue {
+    background: #aee7ff !important;
+    padding: 0 4px;
+    border-radius: 2px;
+    font-weight: 600;
+    font-style: normal;
+    font-family: Consolas, "Courier New", monospace !important;
+}
+
+#specification .code-block,
+#specification .code-box,
+#specification pre {
+    margin-left: 1.4em;
+}
+
+mark.cmd {
+    background: #ffeb70 !important;
+    padding: 0 3px !important;
+    font-style: italic !important;
+    font-weight: 600 !important;
+}
+
+#specification mark.hl-blue {
+    background: #aee7ff !important;
+    font-family: Consolas, "Courier New", monospace !important;
+}
+
+#task mark.cmd {
+    background: #ffeb70 !important;
+    padding: 0 3px !important;
+    font-style: italic !important;
+    font-weight: 600 !important;
+}
+
+#specification mark.cmd {
+    background: none !important;
+    padding: 0 !important;
+    font-style: italic !important;
+    font-weight: 600 !important;
+}
+
+#genai ul {
+    margin: 6px 0;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+#genai ul > li {
+    padding-left: 1.4em;
+    text-indent: -1.4em;
+}

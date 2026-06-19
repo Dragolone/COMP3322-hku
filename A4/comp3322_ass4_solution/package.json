@@ -1,0 +1,12 @@
+{
+  "name": "comp3322-ass4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.0",
+    "mongoose": "^8.19.0"
+  }
+}

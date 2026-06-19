@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# MySQL data volumes (Docker-generated, machine-specific)
+mysql/data/
+3322/mysql/data/
+
+# Node dependencies (reinstall via npm install)
+node_modules/
+
+# Archives (keep source, not zips)
+*.zip

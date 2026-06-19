@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: #ffffff;
+}
+
+.login-page {
+    width: 420px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.form-panel {
+    width: 310px;
+    margin: 0 auto;
+}
+
+.hidden {
+    display: none;
+}
+
+form {
+    border: 1px solid #999;
+    padding: 18px 20px 12px;
+    text-align: left;
+}
+
+.field-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.field-row label {
+    width: 90px;
+    font-size: 14px;
+}
+
+.field-row input {
+    width: 170px;
+    box-sizing: border-box;
+}
+
+.button-row {
+    text-align: center;
+    margin-top: 4px;
+}
+
+button {
+    padding: 2px 10px;
+    cursor: pointer;
+}
+
+.switch-line {
+    margin-top: 16px;
+    font-size: 13px;
+}
+
+.message {
+    min-height: 20px;
+    margin: 6px 0 0;
+    color: #e1a400;
+    font-size: 13px;
+    font-weight: bold;
+}

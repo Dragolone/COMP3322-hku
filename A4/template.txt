@@ -1,0 +1,28 @@
+var express = require('express');
+var app = express();
+
+
+
+
+
+    /* Implement the logic here */
+
+
+
+
+
+
+
+
+
+
+
+// error handler
+app.use(function(err, req, res, next) {
+  res.status(err.status || 500);
+  res.json({'error': err.message});
+});
+
+app.listen(8080, () => {
+  console.log('City app listening on port 8080!')
+});
